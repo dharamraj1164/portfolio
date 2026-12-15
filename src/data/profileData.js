@@ -9,7 +9,7 @@ export const profileData = {
   email: 'dharamraj1164@gmail.com',
   github: 'https://github.com/dharamraj1164',
   linkedin: 'https://linkedin.com/in/tdraj/',
-  resumePath: './resume.pdf',
+  resumePath: `${import.meta.env.BASE_URL}resume.pdf`,
 
   about: {
     paragraphs: [
