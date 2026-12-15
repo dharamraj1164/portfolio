@@ -1,0 +1,78 @@
+export const projectsData = [
+  {
+    id: 'smart-applai',
+    title: 'Smart Applai',
+    role: 'DevOps Engineer',
+    category: 'Cloud Infrastructure & CI/CD',
+    description:
+      'A cloud-based platform that automates applying to multiple job portals for selected job roles, supported by modular AWS infrastructure and a gated multi-environment deployment pipeline.',
+    architectureHighlights: [
+      'Built reusable Terraform modules to provision isolated Development and Production environments.',
+      'Configured AWS EC2, IAM, Application Load Balancer (ALB), Auto Scaling Groups (ASG), Route 53, and API Gateway.',
+      'Engineered a GitHub Actions CI/CD workflow to automate Docker image builds and push images to private Amazon ECR.',
+      'Orchestrated service deployment using Docker Compose with automated Development validation prior to Production.',
+      'Enforced a manual approval gate before promoting releases to the Production environment.',
+    ],
+    techStack: [
+      'Terraform',
+      'AWS EC2',
+      'IAM',
+      'ALB',
+      'ASG',
+      'Route 53',
+      'API Gateway',
+      'Amazon ECR',
+      'Docker',
+      'Docker Compose',
+      'GitHub Actions',
+    ],
+    githubUrl: 'https://github.com/dharamraj1164',
+    featured: true,
+  },
+  {
+    id: 'ecommerce-kubernetes',
+    title: 'E-commerce Kubernetes',
+    role: 'Personal DevOps Lab',
+    category: 'Container Orchestration',
+    description:
+      'A containerized multi-tier e-commerce application deployed on Kubernetes to practice declarative cluster configuration, service discovery, scaling, and automated manifest validation.',
+    architectureHighlights: [
+      'Authored declarative Kubernetes YAML manifests for application Deployments and Services.',
+      'Configured isolated cluster resources using dedicated Kubernetes Namespaces.',
+      'Connected Frontend and Backend services for internal cluster communication.',
+      'Practiced replica management and horizontal scaling behaviors across workloads.',
+      'Integrated GitHub Actions CI workflows to validate Kubernetes manifests on code changes.',
+    ],
+    techStack: [
+      'Kubernetes',
+      'Docker',
+      'YAML',
+      'GitHub Actions',
+      'Linux',
+    ],
+    githubUrl: 'https://github.com/dharamraj1164',
+    featured: false,
+  },
+  {
+    id: 'sonarqube-python-lab',
+    title: 'SonarQube Python Lab',
+    role: 'Personal DevOps Lab',
+    category: 'Code Quality & Static Analysis',
+    description:
+      'A containerized static code analysis environment built to integrate automated code quality inspection and technical debt tracking into Python development workflows.',
+    architectureHighlights: [
+      'Deployed SonarQube Community Edition backed by a persistent PostgreSQL database using Docker Compose.',
+      'Configured Sonar Scanner to execute static code quality analysis against Python codebases.',
+      'Established reproducible local container networking and volume persistence for scan history.',
+    ],
+    techStack: [
+      'SonarQube',
+      'PostgreSQL',
+      'Docker Compose',
+      'Sonar Scanner',
+      'Python',
+    ],
+    githubUrl: 'https://github.com/dharamraj1164',
+    featured: false,
+  },
+];
