@@ -6,7 +6,7 @@ export const profileData = {
     'AWS & DevOps Engineer with 1.2 years of professional experience in cloud infrastructure provisioning, CI/CD automation, containerization, and Infrastructure as Code.',
   location: 'Indore, Madhya Pradesh, India',
   // TODO: Replace this placeholder with your actual email address before deploying
-  email: 'your.email@example.com',
+  email: 'dharamraj1164@gmail.com',
   github: 'https://github.com/dharamraj1164',
   linkedin: 'https://linkedin.com/in/tdraj/',
   resumePath: './resume.pdf',
